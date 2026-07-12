@@ -1,3 +1,5 @@
+import redirectIcon from "./assets/icons/redirect.svg";
+
 export default function App() {
   return (
     <div className="h-screen flex flex-col items-center justify-center text-center mx-auto bg-slate-300">
@@ -10,7 +12,7 @@ export default function App() {
           className="font-semibold text-4xl flex items-center gap-4 w-fit mx-auto text-blue-500 underline"
         >
           LinkedIn
-          <img src="/icons/redirect.svg" className="size-10 inline" />
+          <img src={redirectIcon} className="size-10 inline" />
         </a>
       </div>
     </div>
