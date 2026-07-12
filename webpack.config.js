@@ -34,6 +34,10 @@ export default {
           "css-loader",
           "postcss-loader"
         ]
+      },
+      {
+        test: /\.svg$/i,
+        type: "asset/resource"
       }
     ]
   },
