@@ -1,12 +1,12 @@
 import { Route, Routes } from 'react-router';
 import Home from '../pages/Home';
-import About from '../pages/About';
-import Projects from '../pages/Projects';
+// import About from '../pages/About';
+// import Projects from '../pages/Projects';
 import NotFound from '../pages/NotFound';
 import Contact from '../pages/Contact';
-import Blogs from '../pages/Blogs';
-import Skills from '../pages/Skills';
-import Experience from '../pages/Experience';
+// import Blogs from '../pages/Blogs';
+// import Skills from '../pages/Skills';
+// import Experience from '../pages/Experience';
 import Header from '../components/Header';
 
 export default function AppRouting() {
