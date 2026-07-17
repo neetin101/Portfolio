@@ -1,19 +1,19 @@
 export default {
-    presets: [
-        [
-            "@babel/preset-env",
-            {
-                targets: "defaults"
-            }
-        ],
+  presets: [
+    [
+      '@babel/preset-env',
+      {
+        targets: 'defaults',
+      },
+    ],
 
-        [
-            "@babel/preset-react",
-            {
-                runtime: "automatic"
-            }
-        ],
+    [
+      '@babel/preset-react',
+      {
+        runtime: 'automatic',
+      },
+    ],
 
-        "@babel/preset-typescript"
-    ]
+    '@babel/preset-typescript',
+  ],
 };

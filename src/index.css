@@ -1,1 +1,15 @@
-@import "tailwindcss";
+@import 'tailwindcss';
+
+@layer base {
+  html {
+    @apply min-h-dvh bg-gradient-to-tr from-slate-950 via-slate-500 to-slate-900 bg-fixed;
+  }
+  html,
+  body,
+  #root {
+    @apply flex min-h-dvh flex-col;
+  }
+  #root {
+    @apply flex-1;
+  }
+}
